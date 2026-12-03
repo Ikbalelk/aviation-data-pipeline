@@ -33,7 +33,7 @@ flowchart LR
 ## Démarrage rapide
 
 ```bash
-git clone https://github.com/<ton-user>/aviation-data-pipeline.git
+git clone https://github.com/Ikbalelk/aviation-data-pipeline.git
 cd aviation-data-pipeline
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
