@@ -3,7 +3,7 @@ pipeline, 'warning' ones are reported and the offending rows are handled in tran
 
 from __future__ import annotations
 
-from dataclasses import dataclass, asdict
+from dataclasses import asdict, dataclass
 
 import pandas as pd
 
